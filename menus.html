@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Semana Café</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <!-- ✅ Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+
+  <!-- Hero Title Section -->
+  <section class="about-hero menu-hero">
+    <div class="about-hero-content animate__animated animate__fadeInDown">
+      <h1>Our Menu</h1>
+      <p>Delicious, playful, and brewed with love ☕</p>
+    </div>
+  </section>
+
+
+<!-- Intro Section -->
+<section class="about-content">
+  <div class="about-container">
+    <div class="about-text">
+    <h2>Brewed with Love, Served with Joy</h2>
+
+    <p>
+      From handcrafted lattes to refreshing frappes, every sip at <strong>Semana Café</strong> 
+      is made to brighten your day. Pair your drink with our delightful pastries and light meals — 
+      perfect for study sessions, hangouts, or simply treating yourself. 🍰☕
+    
+    </p>
+  </div>
+  </div>
+</section>
+
+
+  <!-- Best Sellers Section -->
+  <section class="menu-section">
+    <div class="menu-container">
+      <h2 class="animate__animated animate__fadeInUp">✨ Best Sellers ✨</h2>
+      <div class="menu-grid">
+        <!-- 6 placeholders -->
+
+        <div class="menu-card animate__animated animate__zoomIn">
+          <img src="images/SL.jpeg" alt="Best Seller 1">
+          <h3>spanish Latte</h3>
+          <p>A perfect blend of bold espresso, creamy steamed milk, and a touch of sweetness that gives every sip a smooth and velvety finish. This drink beautifully balances rich coffee flavor with a hint of caramelized sugar, making it both comforting and sophisticated a true favorite for those who love a sweet, creamy twist to their latte. ☕✨</p>
+          <span class="price-tag">₱105.00</span>
+        </div>
+
+        <div class="menu-card animate__animated animate__zoomIn" style="animation-delay:0.1s;">
+          <img src="images/CF.jpeg" alt="Best Seller 2">
+          <h3>Cheese Fries</h3>
+          <p>Crispy golden fries smothered in rich, melted cheese that stretches with every bite! 🧀✨ Perfectly seasoned and irresistibly cheesy, this snack delivers the ultimate comfort and crunch a crowd favorite that’s simply impossible to resist. 🍟🔥</p>
+        <span class="price-tag">₱110.00</span>
+        </div>
+
+        <div class="menu-card animate__animated animate__zoomIn" style="animation-delay:0.2s;">
+          <img src="images/SM.jpeg" alt="Best Seller 3">
+          <h3>Strawberry Milk</h3>
+          <p>A sweet and creamy delight made with fresh milk and luscious strawberries blended to perfection. 🍓🥛 Its vibrant pink color and refreshing taste make every sip a burst of fruity goodness simple, smooth, and absolutely irresistible! 💖✨</p>
+        <span class="price-tag">₱100.00</span>
+        </div>
+
+        <div class="menu-card animate__animated animate__zoomIn" style="animation-delay:0.3s;">
+          <img src="images/CM.jpeg" alt="Best Seller 4">
+          <h3>Caramel Macchiato </h3>
+          <p>A luxurious mix of bold espresso, velvety steamed milk, and a drizzle of golden caramel on top. ☕🍯 Each sip offers a perfect balance of rich coffee and sweet, buttery flavor smooth, elegant, and absolutely delightful! ✨</p>
+        <span class="price-tag">₱110.00</span>
+        </div>
+
+        <div class="menu-card animate__animated animate__zoomIn" style="animation-delay:0.4s;">
+          <img src="images/M.jpeg" alt="Best Seller 5">
+          <h3>Marinara</h3>
+          <p>A classic Italian favorite bursting with rich tomato flavor, herbs, and a hint of garlic. 🍅✨ Perfectly tangy and savory, this sauce brings a taste of Italy to every bite  simple, fresh, and undeniably delicious!🍝</p>
+        <span class="price-tag">₱175.00</span>
+        </div>
+
+        <div class="menu-card animate__animated animate__zoomIn" style="animation-delay:0.5s;">
+          <img src="images/BS GS BM.jpeg" alt="Best Seller 6">
+          <h3>Blueberry Soda - Greenapple Soda - Blueberry Milk</h3>
+          <p>a trio of refreshing and flavorful delights! 💙💚💜 The Blueberry Soda bursts with sweet, fizzy blueberry goodness, while the Green Apple Soda brings a zesty, tangy twist that’s crisp and energizing. And for something creamy, the Blueberry Milk blends smooth, fresh milk with juicy blueberries for a sweet, velvety finish. Each sip is a vibrant experience fruity, fun, and irresistibly refreshing! 🥤✨</p>
+        <span class="price-tag">₱80.00, ₱75.00, ₱100.oo </span>
+        </div>
+      </div>
+
+
+      <!-- Button to open modal -->
+      <div class="menu-btn-wrapper">
+        <a href="#" class="menu-btn" id="openMenuBtn">See Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+<!-- Popup Modal -->
+<div id="menuModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" id="closeMenuBtn">&times;</span>
+    <img src="images/semana1.png" alt="Semana Café Menu" />
+  </div>
+</div>
+
+
+  <!-- Footer -->
+  <div id="footer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
